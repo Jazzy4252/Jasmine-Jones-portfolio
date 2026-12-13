@@ -1,5 +1,5 @@
-Jasmine R. Jones
-Professional Writing Portfolio
+#Jasmine R. Jones
+## Professional Writing Portfolio
 Welcome to my professional writing portfolio. I am currently pursuing a Bachelor of Science in Computer Information Systems at Post University. This portfolio showcases selected projects completed during CIS311 Technical Writing and demonstrates my growth in professional communication, research, critical thinking, and technical writing.
 
 The assignments included in this portfolio reflect my ability to analyze information, conduct research, communicate with diverse audiences, and develop professional documents. Each project represents an important step in my development as both a student and a future technology professional.
